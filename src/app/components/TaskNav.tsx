@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 const tasks = [
   { id: 1, label: "Task 1", href: "/task1" },
   { id: 2, label: "Task 2", href: "/task2" },
+  { id: 3, label: "Task 3", href: "/task3" },
 ];
 
 export function TaskNav() {
